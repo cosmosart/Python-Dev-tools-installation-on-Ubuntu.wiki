@@ -1,11 +1,9 @@
 Welcome to the edX_UCSD_microMaster_DSE230_environment_setup wiki!
 
 # Setting up an Apache Spark environment from scratch.
-    * This class will use python3 not python2.
+    * This class will use python3, not python2.
     * The easiest way to install everything is to use the Docker instance that we provide. 
-      If for whatever reason, you cannot install Docker 
-      then we also provide instructions to download and install the required Python implementation 
-      and associated libaries.
+      If for whatever reason, you cannot install Docker then we also provide instructions to download and install the required Python implementation and associated libraries.
     * There are software installation directions on the course page
 
 ### 1. For Ubuntu Users
