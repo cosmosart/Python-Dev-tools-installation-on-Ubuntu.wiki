@@ -13,3 +13,8 @@
 if npm version less than 6.3 need to upgrade for Node.js v10.x.x
 
 `npm install -g npm@latest`
+
+4. Install Jupyterhub
+
+`pip install jupyterhub`
+
