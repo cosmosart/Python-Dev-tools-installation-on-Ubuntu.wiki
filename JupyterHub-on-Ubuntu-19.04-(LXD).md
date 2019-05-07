@@ -46,10 +46,10 @@ edit /lib/systemd/system/jupyterhub.service and /etc/systemd/system/jupyterhub.s
 [Unit]
 Description=Jupyterhub
 
-[Service]
-User=root
-Environment="PATH=/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/opt/anaconda3/bin"
-ExecStart=/usr/local/bin/jupyterhub -f /home/ubuntu/jupyterhub_config.py
+### [Service]
+### User=root
+### Environment="PATH=/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/opt/anaconda3/bin"
+### ExecStart=/usr/local/bin/jupyterhub -f /home/ubuntu/jupyterhub_config.py
 
-[Install]
-WantedBy=multi-user.target
+### [Install]
+### WantedBy=multi-user.target
