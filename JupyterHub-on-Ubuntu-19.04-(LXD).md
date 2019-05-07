@@ -58,5 +58,7 @@ edit /lib/systemd/system/jupyterhub.service and /etc/systemd/system/jupyterhub.s
 > WantedBy=multi-user.target
 
 `systemctl daemon-reload`
+
 `systemctl start jupyterhub`
+
 `systemctl enable jupyterhub.service`
