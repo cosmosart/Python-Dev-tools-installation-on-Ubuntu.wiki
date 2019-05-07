@@ -1,11 +1,15 @@
 1. Install pip 
+
 `apt install python3-pip`
 
 2.Install npm
+
 `apt install npm`
 
 3. Check npm version
+
 `npm -v`
 
 if npm version less than 6.3 need to upgrade for Node.js v10.x.x
+
 `npm install -g npm@latest`
