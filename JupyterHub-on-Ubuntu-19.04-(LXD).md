@@ -37,5 +37,5 @@ if npm version less than 6.3 need to upgrade for Node.js v10.x.x
 > c.JupyterHub.admin_access = False
 > c.JupyterHub.admin_users = {_USERNANE_}
 > c.JupyterHub.authenticator_class = 'jupyterhub.auth.PAMAuthenticator'
-> # c.JupyterHub.port = port
+> c.JupyterHub.port = port number
 > c.Authenticator.whitelist = {_USERNANE_}
