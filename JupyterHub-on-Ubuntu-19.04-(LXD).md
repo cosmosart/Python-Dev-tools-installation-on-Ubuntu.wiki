@@ -44,14 +44,17 @@ if npm version less than 6.3 need to upgrade for Node.js v10.x.x
 edit /lib/systemd/system/jupyterhub.service and /etc/systemd/system/jupyterhub.service as follows:
 
 > _[Unit]_
+
 > Description=Jupyterhub
 
 > _[Service]_
+
 > User=root
 > Environment="PATH=/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/opt/anaconda3/bin"
 > ExecStart=/usr/local/bin/jupyterhub -f /home/ubuntu/jupyterhub_config.py
 
 > _[Install]_
+
 > WantedBy=multi-user.target
 
 `systemctl daemon-reload`
