@@ -32,10 +32,24 @@ if npm version less than 6.3 need to upgrade for Node.js v10.x.x
 
 8. Config JupyterHub
 
-`nano jupyterhub_config.py
+`nano jupyterhub_config.py`
 
 > c.JupyterHub.admin_access = False
 > c.JupyterHub.admin_users = {_USERNANE_}
 > c.JupyterHub.authenticator_class = 'jupyterhub.auth.PAMAuthenticator'
 > c.JupyterHub.port = port number
 > c.Authenticator.whitelist = {_USERNANE_}
+
+9. Make Jupyterhub as a service
+edit /lib/systemd/system/jupyterhub.service and /etc/systemd/system/jupyterhub.service as follows:
+
+[Unit]
+Description=Jupyterhub
+
+[Service]
+User=root
+Environment="PATH=/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/opt/anaconda3/bin"
+ExecStart=/usr/local/bin/jupyterhub -f /home/ubuntu/jupyterhub_config.py
+
+[Install]
+WantedBy=multi-user.target
