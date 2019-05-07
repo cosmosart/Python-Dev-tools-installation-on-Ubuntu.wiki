@@ -43,13 +43,17 @@ if npm version less than 6.3 need to upgrade for Node.js v10.x.x
 9. Make Jupyterhub as a service
 edit /lib/systemd/system/jupyterhub.service and /etc/systemd/system/jupyterhub.service as follows:
 
-[Unit]
-Description=Jupyterhub
+> [Unit]
+> Description=Jupyterhub
 
-### [Service]
-### User=root
-### Environment="PATH=/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/opt/anaconda3/bin"
-### ExecStart=/usr/local/bin/jupyterhub -f /home/ubuntu/jupyterhub_config.py
+> [Service]
+> User=root
+> Environment="PATH=/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/opt/anaconda3/bin"
+> ExecStart=/usr/local/bin/jupyterhub -f /home/ubuntu/jupyterhub_config.py
 
-### [Install]
-### WantedBy=multi-user.target
+> [Install]
+> WantedBy=multi-user.target
+
+`systemctl daemon-reload`
+`systemctl start jupyterhub`
+`systemctl enable jupyterhub.service`
