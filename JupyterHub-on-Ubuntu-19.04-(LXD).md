@@ -18,3 +18,11 @@ if npm version less than 6.3 need to upgrade for Node.js v10.x.x
 
 `pip install jupyterhub`
 
+5. install configurable-http-proxy
+
+`npm install -g configurable-http-proxy`
+
+6. install notebook
+
+`pip install notebook`
+
