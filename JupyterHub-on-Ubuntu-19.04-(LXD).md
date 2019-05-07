@@ -1,5 +1,7 @@
 1. Install pip 
+
 `apt install python3-pip`
+
 2.Install npm
 `apt install npm`
 3. Check npm version
