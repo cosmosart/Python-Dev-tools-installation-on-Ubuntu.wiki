@@ -2,7 +2,7 @@
 
 `apt install python3-pip`
 
-2.Install npm
+2. Install npm
 
 `apt install npm`
 
