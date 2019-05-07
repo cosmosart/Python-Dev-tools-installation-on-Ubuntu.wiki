@@ -26,3 +26,16 @@ if npm version less than 6.3 need to upgrade for Node.js v10.x.x
 
 `pip install notebook`
 
+7. Generate jupyterhub config file
+
+`jupyterhub --generate-config`
+
+8. Config JupyterHub
+
+`nano jupyterhub_config.py`
+
+`c.JupyterHub.admin_access = False`
+`c.JupyterHub.admin_users = {_USERNANE_}`
+`c.JupyterHub.authenticator_class = 'jupyterhub.auth.PAMAuthenticator'`
+`# c.JupyterHub.port = port`
+`c.Authenticator.whitelist = {_USERNANE_}`
