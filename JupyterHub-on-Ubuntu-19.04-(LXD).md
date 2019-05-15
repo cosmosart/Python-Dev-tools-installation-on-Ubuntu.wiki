@@ -16,6 +16,8 @@ if npm version less than 6.3 need to upgrade for Node.js v10.x.x
 
 4. Install Jupyterhub
 
+`pip3 install -U pip`
+
 `pip install jupyterhub`
 
 5. install configurable-http-proxy
